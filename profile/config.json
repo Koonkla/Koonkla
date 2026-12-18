@@ -1,0 +1,19 @@
+{
+  "username": "Koonkla",
+  "displayName": "KOONKLA",
+  "headline": "Building useful digital products",
+  "subtitle": "Web apps · AI workflows · bots and creative tools",
+  "accent": "#36c96d",
+  "about": [
+    ["HEAD","Build web products that solve real problems"],
+    ["DEV","Explore AI-assisted engineering and automation"],
+    ["LAB","Prototype games, interfaces and interactive tools"]
+  ],
+  "stack": ["JavaScript","React","Node.js","Supabase","Vercel","Cloudflare","Blender","Unity","MongoDB","Git","VS Code","Codex"],
+  "projects": [
+    {"name":"TripOra","type":"WEB APP","description":"Adventure-based travel planning"},
+    {"name":"Hatyai My Home","type":"CIVIC TECH","description":"Community tools and city information"},
+    {"name":"Heatwave","type":"GAME JAM","description":"Level design, obstacles and Unity development"},
+    {"name":"Student Council","type":"WEB PROJECT","description":"Early hands-on web development"}
+  ]
+}
